@@ -16,8 +16,6 @@
 |---|---|---|
 | [**Echo: Payment Forecast**](https://github.com/nanthapak/echo-payment-forecast) | Shows the chance a payment leaves rent or bills unpaid before payday, using Monte Carlo cash-flow forecasts and a LightGBM warning model. Caught **81%** of shortfalls on 1M+ real bank transactions vs. 73% for a rule baseline. KBTG Hackathon Top 30 of 512, solo | Python, LightGBM, NumPy, pandas |
 | [**Algorithmic Stock Trading System**](https://github.com/nanthapak/Algorithmic_Stock_Trading_System) | Buy/Sell/Hold signals from 10 technical indicators, optimized with Differential Evolution. 3rd place at NSC, with a research paper | Python, scikit-learn, Streamlit |
-| [**AI-Generated Image Detection**](https://github.com/nanthapak/CNN_AI_image_detection) | CNN that tells real photos from AI-generated ones, reaching **94.8% test accuracy** on 20,000 images | PyTorch |
-| [**Business Bankruptcy Prediction**](https://github.com/nanthapak/Bussiness_Bankrupt_Prediction) | Predicts company bankruptcy from 95 financial ratios, with a focus on handling heavy class imbalance | scikit-learn, pandas |
 
 ---
 
